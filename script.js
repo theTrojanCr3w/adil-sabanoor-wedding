@@ -1,7 +1,7 @@
 // ================= CUSTOMIZE YOUR INVITATION HERE =================
 const wedding = {
-  partnerOne: "Adil Chodu",
-  partnerTwo: "SabaNoor Mahood",
+  partnerOne: "Adil Mahmood",
+  partnerTwo: "Saba Noor",
   // Date format: YYYY-MM-DDTHH:MM:SS (local time)
   date: "2027-01-27T10:30:00",
   displayDate: "27 January 2027",
